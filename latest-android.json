@@ -1,0 +1,14 @@
+{
+  "app": "FlowKeyboard",
+  "platform": "android",
+  "version": "4.0",
+  "versionCode": 47,
+  "prerelease": false,
+  "published": "2026-12-26",
+  "page": "https://github.com/szsolt76/flowkeyboard-public/releases/tag/v4.0",
+  "sha256": "c5b3d7806c11f5bd7db164b3caa64beb8500b3e6478dccd142dc14b32b426be4",
+  "size": 5191820,
+  "downloads": {
+    "android": "https://github.com/szsolt76/flowkeyboard-public/releases/download/v4.0/FlowKeyboard-v4.0.apk"
+  }
+}
