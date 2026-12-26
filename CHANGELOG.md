@@ -3,6 +3,11 @@
 A FlowKeyboard kiadásai. A telepítőfájl (APK) a kiadások oldaláról tölthető le; a 4.0-tól a program magától
 is szól, ha új verzió jelenik meg.
 
+## 4.0.1 – 2026-12-26
+- **Két új kapcsoló a gyorsmenüben**: Magyar ékezetek (külön billentyűk az ékezetes betűknek) és Félreütés-javító
+- Javítva: a gyorsmenü kapcsolói azonnal mutatják az új állapotukat
+- Javítva: a megnyitott gyorsmenü gombja minden témában jól látható marad az eszköztáron
+
 ## 4.0 – 2026-12-26
 - **Új gyorsmenü**: a funkciók négy fülön (Eszközök, Szerkesztés, Forma, Kapcsolók), fülenként egyforma kártyákon,
   görgetés nélkül. A formák kis rajzokból választhatók, a kapcsolókon látszik, mi van bekapcsolva. A Beállítások
